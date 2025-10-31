@@ -1,0 +1,20 @@
+/* Animated gradient background for login page */
+.login-animated-bg {
+  min-height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #42e695, #ff6ec4, #f7971e, #ffd200, #21d4fd, #b721ff);
+  background-size: 1600% 1600%;
+  animation: gradientMotion 18s ease-in-out infinite;
+}
+
+@keyframes gradientMotion {
+  0% {background-position:0% 50%}
+  25% {background-position:50% 100%}
+  50% {background-position:100% 50%}
+  75% {background-position:50% 0%}
+  100% {background-position:0% 50%}
+}
